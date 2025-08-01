@@ -18,7 +18,7 @@
         ]
     },
     "running": {
-        "start_command": "./java/bin/java -jar server.jar",
+        "start_command": "./java/bin/java -jar server.jar nogui",
         "running_text": "s)! For help, type \"help\""
     },
     "version": "1.0.0",
